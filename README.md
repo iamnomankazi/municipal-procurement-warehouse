@@ -30,8 +30,6 @@ Key steps:
 - Cleaned missing and malformed values
 - Prepared dimension-ready dataframes
 
-The goal was to treat this like a real ingestion pipeline rather than a quick notebook cleanup.
-
 ---
 
 ## Data Warehouse Design
